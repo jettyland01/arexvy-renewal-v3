@@ -1,11 +1,75 @@
-<svg width="144" height="144" viewBox="0 0 144 144" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M63 105L72 114L81 105" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M21 139.5C21 120 36 109.5 57 106.5L63 105V97.2M123 139.5C123 120 108 109.5 87 106.5L81 105V97.2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M46.5 63C46.5 43.5 58.5 31.5 72 31.5C85.5 31.5 97.5 43.5 97.5 63V70.5C97.5 87 85.5 99 72 99C58.5 99 46.5 87 46.5 70.5V63Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M46.5 67.5C40.5 66 36.75 69.75 36.75 74.25C36.75 78.75 41.25 82.5 48.825 82.5M97.5 67.5C103.5 66 107.25 69.75 107.25 74.25C107.25 78.75 102.75 82.5 95.175 82.5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M45.75 72C42 64.5 41.25 54 44.25 45C48.75 31.5 59.25 24 72.75 24C87.75 24 98.25 33 99.75 46.5C100.5 54 99.75 61.5 97.5 67.5C96 61.5 93.75 57 90.75 54C80.25 58.5 65.25 57 56.25 49.5C53.25 55.5 48.75 61.5 45.75 72Z" fill="#592C82" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M59.75 32C53.75 35.75 50.75 41 50 47.75" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#DCCBF5"/>
-<path d="M57.75 72H65.25M78.75 72H86.25" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M68.4 86.25C68.4 87.1252 68.7793 87.9646 69.4544 88.5835C70.1295 89.2023 71.0452 89.55 72 89.55C72.9548 89.55 73.8704 89.2023 74.5456 88.5835C75.2207 87.9646 75.6 87.1252 75.6 86.25C75.6 85.3748 75.2207 84.5354 74.5456 83.9166C73.8704 83.2977 72.9548 82.95 72 82.95C71.0452 82.95 70.1295 83.2977 69.4544 83.9166C68.7793 84.5354 68.4 85.3748 68.4 86.25Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M106.5 45L117 55.5M117 45L106.5 55.5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#0DA5B3"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="149.53 -4.12 144 144"><defs>
+    <style>
+      .cong-1, .cong-2, .cong-3, .cong-4 {
+        stroke: #592c82;
+      }
+
+      .cong-1, .cong-2, .cong-5, .cong-6 {
+        fill: none;
+      }
+
+      .cong-1, .cong-3, .cong-7, .cong-8, .cong-4, .cong-5, .cong-6 {
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 3px;
+      }
+
+      .cong-9, .cong-7 {
+        fill: #bfeaef;
+      }
+
+      .cong-2 {
+        stroke-miterlimit: 10;
+        stroke-width: 5px;
+      }
+
+      .cong-10 {
+        fill: #2a1a4a;
+        font-family: Pretendard-Regular, Pretendard;
+        font-size: 14px;
+        isolation: isolate;
+      }
+
+      .cong-3, .cong-8 {
+        fill: #fff;
+      }
+
+      .cong-11 {
+        fill: #0da5b3;
+      }
+
+      .cong-7, .cong-8, .cong-5 {
+        stroke: #0da5b3;
+      }
+
+      .cong-4 {
+        fill: #592c82;
+      }
+
+      .cong-6 {
+        stroke: #dccbf5;
+      }
+    </style>
+  </defs><g>
+      <path class="cong-1" d="M212.53,100.88l9,9,9-9"/>
+      <path class="cong-1" d="M196.03,58.88c0-19.5,12-31.5,25.5-31.5s25.5,12,25.5,31.5v7.5c0,16.5-12,28.5-25.5,28.5s-25.5-12-25.5-28.5v-7.5Z"/>
+      <path class="cong-1" d="M196.03,63.38c-6-1.5-9.75,2.25-9.75,6.75s4.5,8.25,12.08,8.25M247.03,63.38c6-1.5,9.75,2.25,9.75,6.75s-4.5,8.25-12.07,8.25"/>
+      <path class="cong-4" d="M195.28,67.88c-3.75-7.5-4.5-18-1.5-27,4.5-13.5,15-21,28.5-21,15,0,25.5,9,27,22.5.75,7.5,0,15-2.25,21-1.5-6-3.75-10.5-6.75-13.5-10.5,4.5-25.5,3-34.5-4.5-3,6-7.5,12-10.5,22.5Z"/>
+      <path class="cong-6" d="M209.28,27.88c-6,3.75-9,9-9.75,15.75"/>
+      <path class="cong-1" d="M207.28,67.88h7.5M228.28,67.88h7.5"/>
+      <path class="cong-1" d="M217.03,87.38h9"/>
+      <path class="cong-1" d="M231.31,100.32h8.75c17.61,0,31.94,16.15,32.46,33.71"/>
+      <path class="cong-1" d="M170.54,134.03c.52-17.56,14.85-33.71,32.46-33.71h9.02"/>
+      <line class="cong-1" x1="212.01" y1="93.11" x2="212.01" y2="99.72"/>
+      <line class="cong-1" x1="231.08" y1="93.11" x2="231.08" y2="99.72"/>
+      <line class="cong-4" x1="215.61" y1="59.47" x2="205.47" y2="60.37"/>
+      <line class="cong-4" x1="228.28" y1="59.47" x2="238.42" y2="60.37"/>
+      <line class="cong-5" x1="215.53" y1="74.26" x2="210.54" y2="78.58"/>
+      <line class="cong-5" x1="221.08" y1="74.26" x2="216.09" y2="78.58"/>
+      <line class="cong-5" x1="227.04" y1="74.26" x2="222.05" y2="78.58"/>
+      <line class="cong-5" x1="233" y1="74.26" x2="228.01" y2="78.58"/>
+      <path class="cong-9" d="M260.24,35.49c5.25,0,9.5-4.25,9.5-9.5s-4.25-9.5-9.5-9.5-9.5,4.25-9.5,9.5,4.25,9.5,9.5,9.5Z"/>
+      <path class="cong-7" d="M260.24,35.49c5.25,0,9.5-4.25,9.5-9.5s-4.25-9.5-9.5-9.5-9.5,4.25-9.5,9.5,4.25,9.5,9.5,9.5Z"/>
+      <path class="cong-5" d="M263.76,22.78l-7.38,6.41"/>
+      <path class="cong-5" d="M256.72,22.78l7.38,6.41"/>
+    </g></svg>
