@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="240" height="240"><g stroke-width="1.200" stroke-linecap="round" stroke-linejoin="round"><path d="M10 50L48 18l38 32" fill="none" stroke="#592C82"/><path d="M20 41.6V86h56V41.6" fill="none" stroke="#592C82"/><path d="M20 86h56" fill="none" stroke="#592C82"/><path d="M38 68h28a4 4 0 0 1 4 4v8H38Z" fill="none" stroke="#592C82"/><circle cx="33" cy="69.5" r="4.5" fill="none" stroke="#592C82"/><path d="M26 80h44M26 64v22M70 74v6" fill="none" stroke="#592C82"/><path d="M74 14a8 8 0 1 0 10 10 7 7 0 0 1-10-10Z" fill="none" stroke="#0DA5B3"/></g></svg>
+<svg width="240" height="240" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M31 149L119.5 69L208 149" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M31 139L119.5 59L208 139" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M50 133V215H190V133" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M50 215H190" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M95 170H165C167.652 170 170.196 171.054 172.071 172.929C173.946 174.804 175 177.348 175 180V200H95V170Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M93.75 173.75C93.75 179.963 88.7132 185 82.5 185C76.2868 185 71.25 179.963 71.25 173.75C71.25 167.537 76.2868 162.5 82.5 162.5C88.7132 162.5 93.75 167.537 93.75 173.75Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M65 200H175V185M65 160V215" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M185 35C181.705 36.0147 178.727 37.8643 176.358 40.369C173.988 42.8738 172.306 45.9487 171.475 49.2953C170.644 52.6419 170.693 56.1465 171.616 59.4688C172.539 62.7911 174.305 65.8183 176.743 68.2565C179.182 70.6947 182.209 72.4612 185.531 73.3843C188.854 74.3075 192.358 74.356 195.705 73.5251C199.051 72.6943 202.126 71.0123 204.631 68.6425C207.136 66.2727 208.985 63.2955 210 60C206.685 63.3152 202.188 65.1777 197.5 65.1777C192.812 65.1777 188.315 63.3152 185 60C181.685 56.6848 179.822 52.1884 179.822 47.5C179.822 42.8116 181.685 38.3152 185 35Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#0DA5B3"/>
+<path d="M31 139.5V149M208 139V149" stroke-width="3" stroke="#592C82"/>
+<path d="M66 167H73.5" stroke-width="3" stroke="#592C82"/>
+</svg>
