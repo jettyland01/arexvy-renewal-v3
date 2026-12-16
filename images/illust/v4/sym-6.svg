@@ -1,5 +1,1 @@
-<svg width="144" height="144" viewBox="0 0 144 144" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M64.5 12H79.5V48C79.5 57 85.5 63 94.5 69L115.5 81C120 84 121.5 88.5 118.5 93C115.5 97.5 111 99 106.5 96L85.5 84C79.5 81 75 76.5 72 70.5C69 76.5 64.5 81 58.5 84L37.5 96C33 99 28.5 97.5 25.5 93C22.5 88.5 24 84 28.5 81L49.5 69C58.5 63 64.5 57 64.5 48V12Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M66 21H78M66 30H78M66 39H78" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M24 105L16.5 114M120 105L127.5 114M18 87L9 85.5M126 87L135 85.5M36 114L34.5 123M108 114L109.5 123" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#0DA5B3"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="144" height="144"><g stroke-width="2.000" stroke-linecap="round" stroke-linejoin="round"><path d="M43 8h10v24c0 6 4 10 10 14l14 8c3 2 4 5 2 8s-5 4-8 2l-14-8c-4-2-7-5-9-9-2 4-5 7-9 9l-14 8c-3 2-6 1-8-2s-1-6 2-8l14-8c6-4 10-8 10-14Z" fill="none" stroke="#592C82"/><path d="M44 14h8M44 20h8M44 26h8" fill="none" stroke="#592C82"/><path d="M16 70l-5 6M80 70l5 6M12 58l-6-1M84 58l6-1M24 76l-1 6M72 76l1 6" fill="none" stroke="#0DA5B3"/></g></svg>
