@@ -1,0 +1,11 @@
+<svg width="240" height="240" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M55 115L125 55L195 115V220H55V115Z" fill="#DCCBF5"/>
+<path d="M25 125L120 45L215 125" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M50 110V215H190V110" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M50 215H190" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M100 175H170C172.652 175 175.196 176.054 177.071 177.929C178.946 179.804 180 182.348 180 185V205H100V175Z" fill="#DCCBF5"/>
+<path d="M95 170H165C167.652 170 170.196 171.054 172.071 172.929C173.946 174.804 175 177.348 175 180V200H95V170Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M92.5 175C92.5 181.904 86.9036 187.5 80 187.5C73.0964 187.5 67.5 181.904 67.5 175C67.5 168.096 73.0964 162.5 80 162.5C86.9036 162.5 92.5 168.096 92.5 175Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M65 200H175V185M65 160V210" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M185 35C181.705 36.0147 178.727 37.8643 176.358 40.369C173.988 42.8738 172.306 45.9487 171.475 49.2953C170.644 52.6419 170.693 56.1465 171.616 59.4688C172.539 62.7911 174.305 65.8183 176.743 68.2565C179.182 70.6947 182.209 72.4612 185.531 73.3843C188.854 74.3075 192.358 74.356 195.705 73.5251C199.051 72.6943 202.126 71.0123 204.631 68.6425C207.136 66.2727 208.985 63.2955 210 60C206.685 63.3152 202.188 65.1777 197.5 65.1777C192.812 65.1777 188.315 63.3152 185 60C181.685 56.6848 179.822 52.1884 179.822 47.5C179.822 42.8116 181.685 38.3152 185 35Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#0DA5B3"/>
+</svg>

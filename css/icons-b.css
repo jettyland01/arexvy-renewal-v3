@@ -1,0 +1,7 @@
+/* 아이콘 B스타일(오프셋 듀오톤) 2026-12-16 — Figma "아이콘 시스템 (1216)" 기준 */
+svg.icB{display:block;fill:none;stroke:none;overflow:visible}
+svg.icB [stroke]{vector-effect:non-scaling-stroke;stroke-width:2.6px}
+.v3-chips__ico svg.icB [stroke]{stroke-width:2px}
+.vax__ico svg.icB{width:64%;height:64%}
+.dose__ico svg.icB{width:70%;height:70%;margin:0}
+@media (max-width:767px){svg.icB [stroke]{stroke-width:2.2px}.v3-chips__ico svg.icB [stroke]{stroke-width:1.7px}}
