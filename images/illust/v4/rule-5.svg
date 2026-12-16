@@ -1,14 +1,14 @@
 <svg width="240" height="240" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M35 232.5C35 200 60 182.5 95 177.5L105 175V162" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M185.75 200.75L167.5 221.25V237.5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M135 175V162" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M77.5 105C77.5 72.5 97.5 52.5 120 52.5C142.5 52.5 162.5 72.5 162.5 105V117.5C162.5 145 142.5 165 120 165C97.5 165 77.5 145 77.5 117.5V105Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M77.5 112.5C67.5 110 61.25 116.25 61.25 123.75C61.25 131.25 68.75 137.5 81.375 137.5M162.5 112.5C172.5 110 178.75 116.25 178.75 123.75C178.75 131.25 171.25 137.5 158.625 137.5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M76.25 120C70 107.5 68.75 90 73.75 75C81.25 52.5 98.75 40 121.25 40C146.25 40 163.75 55 166.25 77.5C167.5 90 166.25 102.5 162.5 112.5C160 102.5 156.25 95 151.25 90C133.75 97.5 108.75 95 93.75 82.5C88.75 92.5 81.25 102.5 76.25 120Z" fill="#592C82" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M99.75 51.25C89.75 57.5 84.75 66.25 83.5 77.5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#DCCBF5"/>
-<path d="M96.25 111.25L108.75 118.25L96.25 125.25M143.75 111.25L131.25 118.25L143.75 125.25" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M85 142L192.5 156.25C202.5 157.5 208.75 167.5 208.25 178.25C207.5 190 197.5 200.75 185.75 200.75L85 169.25V142Z" fill="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M85 142L56.25 136.5C41.25 133.5 28.75 140.5 28.75 153C28.75 160.5 32.75 165.5 39.25 167.5C41.75 174.25 48.25 177.5 55.75 176L85 169.25V142Z" fill="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M39.25 167.5C47.25 168.5 53.75 164 53.75 157C53.75 152 49.75 148.75 44.25 149.5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M200 133.75L212.5 126.25M203.75 147.5H217.5M195 118.75L202.5 108.75" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#0DA5B3"/>
+<path d="M35 232.5C35 200 60 182.5 95 177.5L105 175V162" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M185.75 200.75L167.5 221.25V237.5" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M135 175V162" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M77.5 105C77.5 72.5 97.5 52.5 120 52.5C142.5 52.5 162.5 72.5 162.5 105V117.5C162.5 145 142.5 165 120 165C97.5 165 77.5 145 77.5 117.5V105Z" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M77.5 112.5C67.5 110 61.25 116.25 61.25 123.75C61.25 131.25 68.75 137.5 81.375 137.5M162.5 112.5C172.5 110 178.75 116.25 178.75 123.75C178.75 131.25 171.25 137.5 158.625 137.5" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M76.25 120C70 107.5 68.75 90 73.75 75C81.25 52.5 98.75 40 121.25 40C146.25 40 163.75 55 166.25 77.5C167.5 90 166.25 102.5 162.5 112.5C160 102.5 156.25 95 151.25 90C133.75 97.5 108.75 95 93.75 82.5C88.75 92.5 81.25 102.5 76.25 120Z" fill="#592C82" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M99.75 51.25C89.75 57.5 84.75 66.25 83.5 77.5" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#DCCBF5"/>
+<path d="M96.25 111.25L108.75 118.25L96.25 125.25M143.75 111.25L131.25 118.25L143.75 125.25" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M85 142L192.5 156.25C202.5 157.5 208.75 167.5 208.25 178.25C207.5 190 197.5 200.75 185.75 200.75L85 169.25V142Z" fill="#FFFFFF" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M85 142L56.25 136.5C41.25 133.5 28.75 140.5 28.75 153C28.75 160.5 32.75 165.5 39.25 167.5C41.75 174.25 48.25 177.5 55.75 176L85 169.25V142Z" fill="#FFFFFF" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M39.25 167.5C47.25 168.5 53.75 164 53.75 157C53.75 152 49.75 148.75 44.25 149.5" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M200 133.75L212.5 126.25M203.75 147.5H217.5M195 118.75L202.5 108.75" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#0DA5B3"/>
 </svg>

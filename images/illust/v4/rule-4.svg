@@ -1,15 +1,15 @@
 <svg width="240" height="240" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M55 95H110L120 115V210C120 212.652 118.946 215.196 117.071 217.071C115.196 218.946 112.652 220 110 220H55C52.3478 220 49.8043 218.946 47.9289 217.071C46.0536 215.196 45 212.652 45 210V115L55 95Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M65 67.5H100V87.5H65V67.5Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M82.5 67.5V55H112.5L122.5 65" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M55 150H110" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M55 95H110L120 115V210C120 212.652 118.946 215.196 117.071 217.071C115.196 218.946 112.652 220 110 220H55C52.3478 220 49.8043 218.946 47.9289 217.071C46.0536 215.196 45 212.652 45 210V115L55 95Z" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M65 67.5H100V87.5H65V67.5Z" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M82.5 67.5V55H112.5L122.5 65" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M55 150H110" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
 <path d="M140 60C142.761 60 145 57.7614 145 55C145 52.2386 142.761 50 140 50C137.239 50 135 52.2386 135 55C135 57.7614 137.239 60 140 60Z" fill="#0DA5B3"/>
 <path d="M155 45C157.761 45 160 42.7614 160 40C160 37.2386 157.761 35 155 35C152.239 35 150 37.2386 150 40C150 42.7614 152.239 45 155 45Z" fill="#0DA5B3"/>
 <path d="M157.5 72.5C160.261 72.5 162.5 70.2614 162.5 67.5C162.5 64.7386 160.261 62.5 157.5 62.5C154.739 62.5 152.5 64.7386 152.5 67.5C152.5 70.2614 154.739 72.5 157.5 72.5Z" fill="#0DA5B3"/>
 <path d="M175 57.5C177.761 57.5 180 55.2614 180 52.5C180 49.7386 177.761 47.5 175 47.5C172.239 47.5 170 49.7386 170 52.5C170 55.2614 172.239 57.5 175 57.5Z" fill="#0DA5B3"/>
-<path d="M165 100H200V210H165V100Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M175 140H225C227.321 140 229.546 140.922 231.187 142.563C232.828 144.204 233.75 146.429 233.75 148.75C233.75 151.071 232.828 153.296 231.187 154.937C229.546 156.578 227.321 157.5 225 157.5H175V140Z" fill="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M187.5 180C187.5 182.761 185.261 185 182.5 185C179.739 185 177.5 182.761 177.5 180C177.5 177.239 179.739 175 182.5 175C185.261 175 187.5 177.239 187.5 180Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M145 115C145 124 151 130 160 130C151 130 145 136 145 145C145 136 139 130 130 130C139 130 145 124 145 115Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#0DA5B3"/>
-<path d="M220 78.75C220 85.5 224.5 90 231.25 90C224.5 90 220 94.5 220 101.25C220 94.5 215.5 90 208.75 90C215.5 90 220 85.5 220 78.75Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#0DA5B3"/>
+<path d="M165 100H200V210H165V100Z" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M175 140H225C227.321 140 229.546 140.922 231.187 142.563C232.828 144.204 233.75 146.429 233.75 148.75C233.75 151.071 232.828 153.296 231.187 154.937C229.546 156.578 227.321 157.5 225 157.5H175V140Z" fill="#FFFFFF" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M187.5 180C187.5 182.761 185.261 185 182.5 185C179.739 185 177.5 182.761 177.5 180C177.5 177.239 179.739 175 182.5 175C185.261 175 187.5 177.239 187.5 180Z" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M145 115C145 124 151 130 160 130C151 130 145 136 145 145C145 136 139 130 130 130C139 130 145 124 145 115Z" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#0DA5B3"/>
+<path d="M220 78.75C220 85.5 224.5 90 231.25 90C224.5 90 220 94.5 220 101.25C220 94.5 215.5 90 208.75 90C215.5 90 220 85.5 220 78.75Z" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#0DA5B3"/>
 </svg>

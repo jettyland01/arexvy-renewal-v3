@@ -1,22 +1,22 @@
 <svg width="240" height="240" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M53.5 199L62.5 208L71.5 199" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#0DA5B3"/>
-<path d="M11.5 233.5C11.5 214 26.5 203.5 47.5 200.5L53.5 199V191.2M113.5 233.5C113.5 214 98.5 203.5 77.5 200.5L71.5 199V191.2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M37 157C37 137.5 49 125.5 62.5 125.5C76 125.5 88 137.5 88 157V164.5C88 181 76 193 62.5 193C49 193 37 181 37 164.5V157Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M37 161.5C31 160 27.25 163.75 27.25 168.25C27.25 172.75 31.75 176.5 39.325 176.5M88 161.5C94 160 97.75 163.75 97.75 168.25C97.75 172.75 93.25 176.5 85.675 176.5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M36.25 166C32.5 158.5 31.75 148 34.75 139C39.25 125.5 49.75 118 63.25 118C78.25 118 88.75 127 90.25 140.5C91 148 90.25 155.5 88 161.5C86.5 155.5 84.25 151 81.25 148C70.75 152.5 55.75 151 46.75 143.5C43.75 149.5 39.25 155.5 36.25 166Z" fill="#592C82" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M48.75 127C42.75 130.75 39.75 136 39 142.75" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#DCCBF5"/>
+<path d="M53.5 199L62.5 208L71.5 199" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#0DA5B3"/>
+<path d="M11.5 233.5C11.5 214 26.5 203.5 47.5 200.5L53.5 199V191.2M113.5 233.5C113.5 214 98.5 203.5 77.5 200.5L71.5 199V191.2" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M37 157C37 137.5 49 125.5 62.5 125.5C76 125.5 88 137.5 88 157V164.5C88 181 76 193 62.5 193C49 193 37 181 37 164.5V157Z" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M37 161.5C31 160 27.25 163.75 27.25 168.25C27.25 172.75 31.75 176.5 39.325 176.5M88 161.5C94 160 97.75 163.75 97.75 168.25C97.75 172.75 93.25 176.5 85.675 176.5" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M36.25 166C32.5 158.5 31.75 148 34.75 139C39.25 125.5 49.75 118 63.25 118C78.25 118 88.75 127 90.25 140.5C91 148 90.25 155.5 88 161.5C86.5 155.5 84.25 151 81.25 148C70.75 152.5 55.75 151 46.75 143.5C43.75 149.5 39.25 155.5 36.25 166Z" fill="#592C82" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M48.75 127C42.75 130.75 39.75 136 39 142.75" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#DCCBF5"/>
 <path d="M52 168.25C53.6569 168.25 55 166.907 55 165.25C55 163.593 53.6569 162.25 52 162.25C50.3431 162.25 49 163.593 49 165.25C49 166.907 50.3431 168.25 52 168.25Z" fill="#592C82"/>
 <path d="M73 168.25C74.6569 168.25 76 166.907 76 165.25C76 163.593 74.6569 162.25 73 162.25C71.3431 162.25 70 163.593 70 165.25C70 166.907 71.3431 168.25 73 168.25Z" fill="#592C82"/>
-<path d="M56.5 180.25C60.25 182.5 64.75 182.5 68.5 180.25" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M168.5 199L177.5 208L186.5 199" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#0DA5B3"/>
-<path d="M126.5 233.5C126.5 214 141.5 203.5 162.5 200.5L168.5 199V191.2M228.5 233.5C228.5 214 213.5 203.5 192.5 200.5L186.5 199V191.2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M152 157C152 137.5 164 125.5 177.5 125.5C191 125.5 203 137.5 203 157V164.5C203 181 191 193 177.5 193C164 193 152 181 152 164.5V157Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M152 161.5C146 160 142.25 163.75 142.25 168.25C142.25 172.75 146.75 176.5 154.325 176.5M203 161.5C209 160 212.75 163.75 212.75 168.25C212.75 172.75 208.25 176.5 200.675 176.5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M151.25 166C147.5 158.5 146.75 148 149.75 139C154.25 125.5 164.75 118 178.25 118C193.25 118 203.75 127 205.25 140.5C206 148 205.25 155.5 203 161.5C201.5 155.5 199.25 151 196.25 148C185.75 152.5 170.75 151 161.75 143.5C158.75 149.5 154.25 155.5 151.25 166Z" fill="#592C82" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M164.75 126C158.75 129.75 155.75 135 155 141.75" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#DCCBF5"/>
-<path d="M163.25 166H170.75M184.25 166H191.75" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M173 182.5H182" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M100 160H140M110 170L100 160L110 150M130 170L140 160L130 150" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#0DA5B3"/>
+<path d="M56.5 180.25C60.25 182.5 64.75 182.5 68.5 180.25" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M168.5 199L177.5 208L186.5 199" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#0DA5B3"/>
+<path d="M126.5 233.5C126.5 214 141.5 203.5 162.5 200.5L168.5 199V191.2M228.5 233.5C228.5 214 213.5 203.5 192.5 200.5L186.5 199V191.2" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M152 157C152 137.5 164 125.5 177.5 125.5C191 125.5 203 137.5 203 157V164.5C203 181 191 193 177.5 193C164 193 152 181 152 164.5V157Z" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M152 161.5C146 160 142.25 163.75 142.25 168.25C142.25 172.75 146.75 176.5 154.325 176.5M203 161.5C209 160 212.75 163.75 212.75 168.25C212.75 172.75 208.25 176.5 200.675 176.5" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M151.25 166C147.5 158.5 146.75 148 149.75 139C154.25 125.5 164.75 118 178.25 118C193.25 118 203.75 127 205.25 140.5C206 148 205.25 155.5 203 161.5C201.5 155.5 199.25 151 196.25 148C185.75 152.5 170.75 151 161.75 143.5C158.75 149.5 154.25 155.5 151.25 166Z" fill="#592C82" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M164.75 126C158.75 129.75 155.75 135 155 141.75" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#DCCBF5"/>
+<path d="M163.25 166H170.75M184.25 166H191.75" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M173 182.5H182" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M100 160H140M110 170L100 160L110 150M130 170L140 160L130 150" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#0DA5B3"/>
 <path d="M215 104.5C217.485 104.5 219.5 102.485 219.5 100C219.5 97.5147 217.485 95.5 215 95.5C212.515 95.5 210.5 97.5147 210.5 100C210.5 102.485 212.515 104.5 215 104.5Z" fill="#0DA5B3"/>
 <path d="M225 119.5C227.485 119.5 229.5 117.485 229.5 115C229.5 112.515 227.485 110.5 225 110.5C222.515 110.5 220.5 112.515 220.5 115C220.5 117.485 222.515 119.5 225 119.5Z" fill="#0DA5B3"/>
 <path d="M212.5 127C214.985 127 217 124.985 217 122.5C217 120.015 214.985 118 212.5 118C210.015 118 208 120.015 208 122.5C208 124.985 210.015 127 212.5 127Z" fill="#0DA5B3"/>
