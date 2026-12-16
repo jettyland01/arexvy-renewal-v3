@@ -154,3 +154,6 @@ dialog.dialog-site .dialog__btns .dialog__go{border-color:#592C82;background:#59
 
 /* 포인트 그림 제거(2026-12-14): 본문만 한 단으로 */
 @media (min-width:1081px){.point{grid-template-columns:minmax(0,1fr)}}
+
+/* 12-16: 아렉스비란 원형 배경을 RSV란 원형과 같은 색으로 */
+.dose__ico,.vax__ico{background:linear-gradient(160deg,#F1ECFB 0%,#E6F5F6 100%)}
