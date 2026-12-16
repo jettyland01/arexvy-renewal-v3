@@ -1,9 +1,8 @@
-<svg width="144" height="146" viewBox="0 0 144 146" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M25.9995 146C25.9995 126.5 40.9995 116 61.9995 113L67.9995 111.5H85.9995L91.9995 113C113 116 128 126.5 128 146H25.9995Z" fill="#DCCBF5"/>
-<path d="M21 139.5C21 120 36 109.5 57 106.5L63 105M123 139.5C123 120 108 109.5 87 106.5L81 105" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M63 94.5V106.5M81 94.5V106.5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
-<path d="M63 106.5L72 115.5L81 106.5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#0DA5B3"/>
-<path d="M51.4995 67.9995C51.4995 48.4995 63.4995 36.4995 76.9995 36.4995C90.4995 36.4995 102.5 48.4995 102.5 67.9995V75.4995C102.5 91.9995 90.4995 104 76.9995 104C63.4995 104 51.4995 91.9995 51.4995 75.4995V67.9995Z" fill="#DCCBF5"/>
+<svg width="144" height="144" viewBox="0 0 144 144" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M21 139.5C21 120 36 109 57 106L63 105" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M124 139.5C124 120 109 109 88 106L82 105" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M63 98V106M81 98V106" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
+<path d="M63 106.5L72 115.5L81 106.5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
 <path d="M46.5 63C46.5 43.5 58.5 31.5 72 31.5C85.5 31.5 97.5 43.5 97.5 63V70.5C97.5 87 85.5 99 72 99C58.5 99 46.5 87 46.5 70.5V63Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
 <path d="M46.5 67.5C40.5 66 36.75 69.75 36.75 74.25C36.75 78.75 40.5 82.5 46.5 81.75M97.5 67.5C103.5 66 107.25 69.75 107.25 74.25C107.25 78.75 103.5 82.5 97.5 81.75" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
 <path d="M45.75 72C42 64.5 41.25 54 44.25 45C48.75 31.5 59.25 24 72.75 24C87.75 24 98.25 33 99.75 46.5C100.5 54 99.75 61.5 97.5 67.5C96 61.5 93.75 57 90.75 54C80.25 58.5 65.25 57 56.25 49.5C53.25 55.5 48.75 61.5 45.75 72Z" fill="#592C82" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#592C82"/>
