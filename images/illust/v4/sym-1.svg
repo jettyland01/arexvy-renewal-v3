@@ -1,68 +1,86 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="-19.51 -4.12 144 144"><defs>
     <style>
-      .runn-1, .runn-2, .runn-3, .runn-4 {
+      .runn-1, .runn-2, .runn-3, .runn-4, .runn-5 {
         stroke: #592c82;
       }
 
-      .runn-1, .runn-2, .runn-5, .runn-6 {
+      .runn-1, .runn-2, .runn-3, .runn-6, .runn-7 {
         fill: none;
       }
 
-      .runn-1, .runn-3, .runn-7, .runn-8, .runn-4, .runn-5, .runn-6 {
+      .runn-1, .runn-2, .runn-4, .runn-8, .runn-9, .runn-5, .runn-6, .runn-7 {
         stroke-linecap: round;
         stroke-linejoin: round;
+      }
+
+      .runn-1, .runn-8, .runn-9, .runn-5, .runn-6, .runn-7 {
         stroke-width: 3px;
       }
 
-      .runn-9, .runn-7 {
+      .runn-10, .runn-8 {
         fill: #bfeaef;
       }
 
       .runn-2 {
+        stroke-width: 2px;
+      }
+
+      .runn-3 {
         stroke-miterlimit: 10;
         stroke-width: 5px;
       }
 
-      .runn-10 {
-        fill: #2a1a4a;
-        font-family: Pretendard-Regular, Pretendard;
-        font-size: 14px;
+      .runn-11, .runn-12 {
         isolation: isolate;
       }
 
-      .runn-3, .runn-8 {
-        fill: #fff;
-      }
-
-      .runn-11 {
+      .runn-13 {
         fill: #0da5b3;
       }
 
-      .runn-7, .runn-8, .runn-5 {
+      .runn-4 {
+        stroke-width: 3px;
+      }
+
+      .runn-4, .runn-9 {
+        fill: #fff;
+      }
+
+      .runn-8, .runn-9, .runn-6 {
         stroke: #0da5b3;
       }
 
-      .runn-4 {
+      .runn-14, .runn-5 {
         fill: #592c82;
       }
 
-      .runn-6 {
+      .runn-12 {
+        fill: #2a1a4a;
+        font-family: PretendardVariable-Regular, 'Pretendard Variable';
+        font-size: 14px;
+        font-variation-settings: 'wght' 400;
+      }
+
+      .runn-7 {
         stroke: #dccbf5;
       }
     </style>
   </defs><g>
-      <path class="runn-1" d="M43.49,100.88l9,9,9-9"/>
-      <path class="runn-1" d="M26.99,58.88c0-19.5,12-31.5,25.5-31.5s25.5,12,25.5,31.5v7.5c0,16.5-12,28.5-25.5,28.5s-25.5-12-25.5-28.5v-7.5Z"/>
-      <path class="runn-1" d="M26.99,63.38c-6-1.5-9.75,2.25-9.75,6.75s4.5,8.25,12.08,8.25M77.99,63.38c6-1.5,9.75,2.25,9.75,6.75s-4.5,8.25-12.07,8.25"/>
-      <path class="runn-4" d="M26.24,67.88c-3.75-7.5-4.5-18-1.5-27,4.5-13.5,15-21,28.5-21,15,0,25.5,9,27,22.5.75,7.5,0,15-2.25,21-1.5-6-3.75-10.5-6.75-13.5-10.5,4.5-25.5,3-34.5-4.5-3,6-7.5,12-10.5,22.5Z"/>
-      <path class="runn-6" d="M40.24,27.88c-6,3.75-9,9-9.75,15.75"/>
-      <path class="runn-1" d="M38.24,67.88h7.5M59.24,67.88h7.5"/>
-      <path class="runn-1" d="M47.99,87.38h9"/>
-      <path class="runn-5" d="M52.49,72.38c-1.95,3-3,4.8-3,6.45,0,.8.32,1.56.88,2.12.56.56,1.33.88,2.12.88s1.56-.32,2.12-.88c.56-.56.88-1.33.88-2.12,0-1.65-1.05-3.45-3-6.45Z"/>
-      <path class="runn-1" d="M62.27,100.32h8.75c17.61,0,31.94,16.15,32.46,33.71"/>
-      <path class="runn-1" d="M1.5,134.03c.52-17.56,14.85-33.71,32.46-33.71h9.02"/>
-      <line class="runn-1" x1="42.98" y1="93.11" x2="42.98" y2="99.72"/>
-      <line class="runn-1" x1="62.04" y1="93.11" x2="62.04" y2="99.72"/>
-      <line class="runn-4" x1="58.39" y1="57.68" x2="68.53" y2="58.59"/>
-      <line class="runn-4" x1="46.39" y1="57.68" x2="36.25" y2="58.59"/>
+      
+      <g>
+        <path class="runn-1" d="M43.49,101.88h0c4.97,4.97,13.03,4.97,18,0h0"/>
+        <path class="runn-1" d="M26.99,59.88c0-19.5,12-31.5,25.5-31.5s25.5,12,25.5,31.5v7.5c0,16.5-12,28.5-25.5,28.5s-25.5-12-25.5-28.5v-7.5Z"/>
+        <path class="runn-1" d="M26.99,64.38c-6-1.5-9.75,2.25-9.75,6.75s4.5,8.25,12.08,8.25M77.99,64.38c6-1.5,9.75,2.25,9.75,6.75s-4.5,8.25-12.07,8.25"/>
+        <path class="runn-5" d="M26.24,68.88c-3.75-7.5-4.5-18-1.5-27,4.5-13.5,15-21,28.5-21,15,0,25.5,9,27,22.5.75,7.5,0,15-2.25,21-1.5-6-3.75-10.5-6.75-13.5-10.5,4.5-25.5,3-34.5-4.5-3,6-7.5,12-10.5,22.5Z"/>
+        <path class="runn-7" d="M40.24,28.88c-6,3.75-9,9-9.75,15.75"/>
+        <path class="runn-1" d="M38.24,68.88h7.5M59.24,68.88h7.5"/>
+        <path class="runn-1" d="M47.99,88.38h9"/>
+        <path class="runn-6" d="M52.49,73.38c-1.95,3-3,4.8-3,6.45,0,.8.32,1.56.88,2.12s1.33.88,2.12.88,1.56-.32,2.12-.88.88-1.33.88-2.12c0-1.65-1.05-3.45-3-6.45Z"/>
+        <path class="runn-1" d="M62.27,101.32h8.75c17.61,0,31.94,16.15,32.46,33.71"/>
+        <path class="runn-1" d="M1.5,135.03c.52-17.56,14.85-33.71,32.46-33.71h9.02"/>
+        <line class="runn-1" x1="42.98" y1="94.11" x2="42.98" y2="100.72"/>
+        <line class="runn-1" x1="62.04" y1="94.11" x2="62.04" y2="100.72"/>
+        <line class="runn-1" x1="58.39" y1="58.68" x2="68.53" y2="59.59"/>
+        <line class="runn-1" x1="46.39" y1="58.68" x2="36.25" y2="59.59"/>
+      </g>
     </g></svg>

@@ -1,78 +1,94 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="487.60 -4.12 144 144"><defs>
     <style>
-      .snee-1, .snee-2, .snee-3, .snee-4 {
+      .snee-1, .snee-2, .snee-3, .snee-4, .snee-5 {
         stroke: #592c82;
       }
 
-      .snee-1, .snee-2, .snee-5, .snee-6 {
+      .snee-1, .snee-2, .snee-3, .snee-6, .snee-7 {
         fill: none;
       }
 
-      .snee-1, .snee-3, .snee-7, .snee-8, .snee-4, .snee-5, .snee-6 {
+      .snee-1, .snee-2, .snee-4, .snee-8, .snee-9, .snee-5, .snee-6, .snee-7 {
         stroke-linecap: round;
         stroke-linejoin: round;
+      }
+
+      .snee-1, .snee-8, .snee-9, .snee-5, .snee-6, .snee-7 {
         stroke-width: 3px;
       }
 
-      .snee-9, .snee-7 {
+      .snee-10, .snee-8 {
         fill: #bfeaef;
       }
 
       .snee-2 {
+        stroke-width: 2px;
+      }
+
+      .snee-3 {
         stroke-miterlimit: 10;
         stroke-width: 5px;
       }
 
-      .snee-10 {
-        fill: #2a1a4a;
-        font-family: Pretendard-Regular, Pretendard;
-        font-size: 14px;
+      .snee-11, .snee-12 {
         isolation: isolate;
       }
 
-      .snee-3, .snee-8 {
-        fill: #fff;
-      }
-
-      .snee-11 {
+      .snee-13 {
         fill: #0da5b3;
       }
 
-      .snee-7, .snee-8, .snee-5 {
+      .snee-4 {
+        stroke-width: 3px;
+      }
+
+      .snee-4, .snee-9 {
+        fill: #fff;
+      }
+
+      .snee-8, .snee-9, .snee-6 {
         stroke: #0da5b3;
       }
 
-      .snee-4 {
+      .snee-14, .snee-5 {
         fill: #592c82;
       }
 
-      .snee-6 {
+      .snee-12 {
+        fill: #2a1a4a;
+        font-family: PretendardVariable-Regular, 'Pretendard Variable';
+        font-size: 14px;
+        font-variation-settings: 'wght' 400;
+      }
+
+      .snee-7 {
         stroke: #dccbf5;
       }
     </style>
   </defs><g>
-      <path class="snee-1" d="M550.6,100.88l9,9,9-9"/>
-      <path class="snee-1" d="M534.1,58.88c0-19.5,12-31.5,25.5-31.5s25.5,12,25.5,31.5v7.5c0,16.5-12,28.5-25.5,28.5s-25.5-12-25.5-28.5v-7.5Z"/>
-      <path class="snee-1" d="M534.1,63.38c-6-1.5-9.75,2.25-9.75,6.75s4.5,8.25,12.08,8.25M585.1,63.38c6-1.5,9.75,2.25,9.75,6.75s-4.5,8.25-12.07,8.25"/>
-      <path class="snee-4" d="M533.35,67.88c-3.75-7.5-4.5-18-1.5-27,4.5-13.5,15-21,28.5-21,15,0,25.5,9,27,22.5.75,7.5,0,15-2.25,21-1.5-6-3.75-10.5-6.75-13.5-10.5,4.5-25.5,3-34.5-4.5-3,6-7.5,12-10.5,22.5Z"/>
-      <path class="snee-6" d="M547.35,27.88c-6,3.75-9,9-9.75,15.75"/>
-      <line class="snee-1" x1="575.09" y1="64.54" x2="566.8" y2="67.26"/>
-      <line class="snee-1" x1="544.9" y1="64.54" x2="553.19" y2="67.26"/>
-      <path class="snee-1" d="M569.38,100.32h8.75c17.61,0,31.94,16.15,32.46,33.71"/>
-      <path class="snee-1" d="M508.61,134.03c.52-17.56,14.85-33.71,32.46-33.71h9.02"/>
-      <line class="snee-1" x1="550.08" y1="93.11" x2="550.08" y2="99.72"/>
-      <line class="snee-1" x1="569.15" y1="93.11" x2="569.15" y2="99.72"/>
-      <line class="snee-4" x1="553.69" y1="59.47" x2="543.54" y2="60.37"/>
-      <line class="snee-4" x1="566.35" y1="59.47" x2="576.49" y2="60.37"/>
-      <line class="snee-5" x1="553.6" y1="72.54" x2="548.61" y2="76.86"/>
-      <line class="snee-5" x1="559.15" y1="72.54" x2="554.16" y2="76.86"/>
-      <line class="snee-5" x1="565.11" y1="72.54" x2="560.12" y2="76.86"/>
-      <line class="snee-5" x1="571.07" y1="72.54" x2="566.08" y2="76.86"/>
-      <path class="snee-1" d="M556.47,79.7c-1.23,1.24-2.08,2.62-2.53,4.14,0,0,5.99-.43,11.17,2.18"/>
-      <line class="snee-1" x1="564.64" y1="86.36" x2="559.71" y2="90.24"/>
-      <circle class="snee-11" cx="529.18" cy="86.95" r="3.67"/>
-      <circle class="snee-11" cx="525.86" cy="95.98" r="2.79"/>
-      <circle class="snee-11" cx="521.74" cy="89.92" r="1.83"/>
-      <circle class="snee-11" cx="536.96" cy="90.61" r="1.83"/>
-      <circle class="snee-11" cx="533.02" cy="96.38" r="1.56"/>
+      
+      <path class="snee-1" d="M550.6,101.88h0c4.97,4.97,13.03,4.97,18,0h0"/>
+      <path class="snee-1" d="M534.1,59.88c0-19.5,12-31.5,25.5-31.5s25.5,12,25.5,31.5v7.5c0,16.5-12,28.5-25.5,28.5s-25.5-12-25.5-28.5v-7.5Z"/>
+      <path class="snee-1" d="M534.1,64.38c-6-1.5-9.75,2.25-9.75,6.75s4.5,8.25,12.08,8.25M585.1,64.38c6-1.5,9.75,2.25,9.75,6.75s-4.5,8.25-12.07,8.25"/>
+      <path class="snee-5" d="M533.35,68.88c-3.75-7.5-4.5-18-1.5-27,4.5-13.5,15-21,28.5-21,15,0,25.5,9,27,22.5.75,7.5,0,15-2.25,21-1.5-6-3.75-10.5-6.75-13.5-10.5,4.5-25.5,3-34.5-4.5-3,6-7.5,12-10.5,22.5Z"/>
+      <path class="snee-7" d="M547.35,28.88c-6,3.75-9,9-9.75,15.75"/>
+      <line class="snee-1" x1="575.09" y1="65.54" x2="566.8" y2="68.26"/>
+      <line class="snee-1" x1="544.9" y1="65.54" x2="553.19" y2="68.26"/>
+      <path class="snee-1" d="M569.38,101.32h8.75c17.61,0,31.94,16.15,32.46,33.71"/>
+      <path class="snee-1" d="M508.61,135.03c.52-17.56,14.85-33.71,32.46-33.71h9.02"/>
+      <line class="snee-1" x1="550.08" y1="94.11" x2="550.08" y2="100.72"/>
+      <line class="snee-1" x1="569.15" y1="94.11" x2="569.15" y2="100.72"/>
+      <line class="snee-1" x1="553.69" y1="60.47" x2="543.54" y2="61.37"/>
+      <line class="snee-1" x1="566.35" y1="60.47" x2="576.49" y2="61.37"/>
+      <line class="snee-6" x1="553.6" y1="73.54" x2="548.61" y2="77.86"/>
+      <line class="snee-6" x1="559.15" y1="73.54" x2="554.16" y2="77.86"/>
+      <line class="snee-6" x1="565.11" y1="73.54" x2="560.12" y2="77.86"/>
+      <line class="snee-6" x1="571.07" y1="73.54" x2="566.08" y2="77.86"/>
+      <path class="snee-2" d="M556.47,80.7c-1.23,1.24-2.08,2.62-2.53,4.14,0,0,5.99-.43,11.17,2.18"/>
+      <line class="snee-2" x1="564.64" y1="87.36" x2="559.71" y2="91.24"/>
+      <circle class="snee-13" cx="529.18" cy="87.95" r="3.67"/>
+      <circle class="snee-13" cx="525.86" cy="96.98" r="2.79"/>
+      <circle class="snee-13" cx="521.74" cy="90.92" r="1.83"/>
+      <circle class="snee-13" cx="536.96" cy="91.61" r="1.83"/>
+      <circle class="snee-13" cx="533.02" cy="97.38" r="1.56"/>
     </g></svg>
